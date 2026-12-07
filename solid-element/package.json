@@ -13,23 +13,23 @@
   },
   "dependencies": {
     "@solidjs/element": "^2.0.2",
-    "@solidjs/web": "^2.0.4",
+    "@solidjs/web": "^2.0.5",
     "component-register": "^0.8.8",
     "lit-html": "^3.3.3",
-    "solid-js": "^2.0.4"
+    "solid-js": "^2.0.5"
   },
   "devDependencies": {
     "@solidjs/babel-plugin": "^2.0.3",
     "@solidjs/testing-library": "1.0.0-rc.2",
     "@solidjs/vite-plugin": "^3.0.1",
     "@testing-library/jest-dom": "^8.0.0",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "jsdom": "^31.0.1",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2008",
+    "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vite-plugin-babel": "^1.7.3",
     "vitest": "^5.1.2"
   }

@@ -15,15 +15,15 @@
   },
   "dependencies": {
     "@solidjs/router": "^2.0.1",
-    "@solidjs/web": "^2.0.4",
-    "solid-js": "^2.0.4"
+    "@solidjs/web": "^2.0.5",
+    "solid-js": "^2.0.5"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   }
 }

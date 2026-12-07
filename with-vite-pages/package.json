@@ -20,15 +20,15 @@
     "jsdom": "^31.0.1",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2008",
+    "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vite-plugin-pages": "^0.33.3",
     "vitest": "^5.1.2"
   },
   "dependencies": {
     "@solidjs/router": "^2.0.1",
-    "@solidjs/web": "^2.0.4",
-    "solid-js": "^2.0.4"
+    "@solidjs/web": "^2.0.5",
+    "solid-js": "^2.0.5"
   }
 }
