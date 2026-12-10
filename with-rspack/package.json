@@ -16,10 +16,10 @@
     "solid-js": "^2.0.5"
   },
   "devDependencies": {
-    "@rsbuild/core": "^2.3.7",
+    "@rsbuild/core": "^2.3.8",
     "@rsbuild/plugin-babel": "^2.1.0",
     "@rsbuild/plugin-solid": "^2.1.1",
-    "@rspack/cli": "^2.3.5",
+    "@rspack/cli": "^2.3.6",
     "@solidjs/router": "^2.0.1",
     "@solidjs/vite-plugin": "^3.0.1",
     "@tailwindcss/postcss": "^4.3.5",
