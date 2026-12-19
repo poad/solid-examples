@@ -17,19 +17,19 @@
   "license": "MIT",
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
-    "@tsrx/typescript-plugin": "^0.7.22",
-    "@types/node": "^26.6.11",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "@tsrx/typescript-plugin": "^0.7.28",
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "dependencies": {
     "@solidjs/router": "^2.0.1",
     "@solidjs/web": "^2.0.5",
-    "@tsrx/solid": "^0.4.18",
-    "@tsrx/vite-plugin-solid": "^0.0.136",
+    "@tsrx/solid": "^0.4.21",
+    "@tsrx/vite-plugin-solid": "^0.0.139",
     "solid-js": "^2.0.5"
   }
 }
