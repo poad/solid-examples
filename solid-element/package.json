@@ -13,10 +13,10 @@
   },
   "dependencies": {
     "@solidjs/element": "^2.0.2",
-    "@solidjs/web": "^2.0.5",
+    "@solidjs/web": "^2.0.6",
     "component-register": "^0.8.8",
     "lit-html": "^3.3.3",
-    "solid-js": "^2.0.5"
+    "solid-js": "^2.0.6"
   },
   "devDependencies": {
     "@solidjs/babel-plugin": "^2.0.4",
@@ -24,7 +24,7 @@
     "@solidjs/vite-plugin": "^3.0.1",
     "@testing-library/jest-dom": "^8.0.0",
     "@types/node": "^26.6.12",
-    "jsdom": "^31.2.0",
+    "jsdom": "^31.3.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",

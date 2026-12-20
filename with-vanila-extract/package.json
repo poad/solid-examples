@@ -14,16 +14,16 @@
   },
   "dependencies": {
     "@solidjs/router": "^2.0.1",
-    "@solidjs/web": "^2.0.5",
+    "@solidjs/web": "^2.0.6",
     "@vanilla-extract/css": "^1.21.3",
-    "solid-js": "^2.0.5"
+    "solid-js": "^2.0.6"
   },
   "devDependencies": {
     "@solidjs/testing-library": "^0.8.10",
     "@solidjs/vite-plugin": "^3.0.1",
     "@testing-library/jest-dom": "^8.0.0",
     "@vanilla-extract/vite-plugin": "^5.2.6",
-    "jsdom": "^31.2.0",
+    "jsdom": "^31.3.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",

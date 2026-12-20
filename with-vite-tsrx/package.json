@@ -27,9 +27,9 @@
   },
   "dependencies": {
     "@solidjs/router": "^2.0.1",
-    "@solidjs/web": "^2.0.5",
+    "@solidjs/web": "^2.0.6",
     "@tsrx/solid": "^0.4.21",
     "@tsrx/vite-plugin-solid": "^0.0.139",
-    "solid-js": "^2.0.5"
+    "solid-js": "^2.0.6"
   }
 }
