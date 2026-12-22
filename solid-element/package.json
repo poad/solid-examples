@@ -25,11 +25,11 @@
     "@testing-library/jest-dom": "^8.0.0",
     "@types/node": "^26.6.12",
     "jsdom": "^31.3.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.3",
     "vite-plugin-babel": "^1.7.3",
     "vitest": "^5.1.2"
   }
